@@ -1,6 +1,21 @@
-backend/.env
+# Environment secrets
 .env
-backend/venv/
+.env.*
+!.env.example
+
+# Python
+.venv/
 venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Editor and OS
+.vscode/
+.DS_Store
+
+# Logs
+*.log

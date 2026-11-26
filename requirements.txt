@@ -1,6 +1,5 @@
-fastapi
-pydantic
-python-dotenv
-google-genai
-requests
-uvicorn
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+google-genai==3.6.1
+python-dotenv==1.2.4
+httpx==0.28.1
